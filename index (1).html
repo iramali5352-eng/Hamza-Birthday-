@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday, Hamza!</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;text-align:center;color:#fff5e8;font-family:"Cormorant Garamond",serif;background:radial-gradient(ellipse at top,#51265f,#211744 48%,#0c1033);overflow:hidden}
+main{width:min(100%,650px);padding:35px 22px;border:1px solid #ffffff35;border-radius:28px;background:#ffffff10;box-shadow:0 20px 80px #0007;backdrop-filter:blur(8px)}
+small{letter-spacing:.2em;text-transform:uppercase;color:#ffd9a3}h1{font:clamp(3.5rem,13vw,6rem) "Great Vibes",cursive;color:#ffd4e5;margin:15px 0 0}.name{font-size:clamp(2.5rem,9vw,4rem);color:#ffd98a}.cake{font-size:clamp(5rem,20vw,8rem);animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px) rotate(2deg)}}p{font-size:clamp(1.2rem,4vw,1.55rem);line-height:1.45}button{border:0;border-radius:30px;padding:13px 24px;margin:15px;background:linear-gradient(110deg,#ff8ab8,#ffd18a);color:#32133d;font:600 1.15rem "Cormorant Garamond",serif}#surprise{display:none;margin-top:20px;padding:18px;border-radius:18px;background:#ffffff12}#surprise.show{display:block}.balloon{position:fixed;bottom:-100px;font-size:45px;animation:up 18s linear infinite}@keyframes up{to{transform:translateY(-120vh)}}
+</style>
+</head>
+<body>
+<div class="balloon" style="left:8%">🎈</div><div class="balloon" style="left:85%;animation-delay:5s;animation-duration:22s">🎈</div>
+<main>
+<small>A little celebration made just for you</small>
+<h1>Happy Birthday</h1><div class="name">Hamza</div>
+<div class="cake">🎂</div>
+<p>May your day be filled with laughter, lovely surprises, and beautiful memories.</p>
+<button id="open">Open your surprise ✨</button>
+<section id="surprise"><div style="font-size:2.5rem">🎁 🌸 🎉</div><p><b>Dear Hamza,</b><br>Wishing you happiness today and always. May the year ahead bring you wonderful moments and dreams that come true!</p><div style="font-size:2rem">💖 🥳 💖</div></section>
+<p style="font-size:1rem;color:#f4cde0">With warm wishes • Have the best birthday!</p>
+</main>
+<script>
+document.getElementById('open').onclick=()=>{let s=document.getElementById('surprise');s.classList.toggle('show');document.getElementById('open').textContent=s.classList.contains('show')?'Close surprise ✨':'Open your surprise ✨'};
+</script>
+</body></html>
